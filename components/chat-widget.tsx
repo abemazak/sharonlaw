@@ -47,8 +47,8 @@ export function ChatWidget() {
           {/* Iframe Container */}
           <div className="w-[calc(100vw-1.5rem)] max-w-[500px] overflow-hidden rounded-2xl shadow-2xl">
             <iframe
-              src="https://lawtte.ai/law-firms/sharonlwigle/widget"
-              allow="microphone; autoplay; clipboard-write"
+              src="https://www.lawtte.ai/law-firms/sharonlwigle/widget"
+              allow="microphone https://www.lawtte.ai; autoplay; clipboard-write"
               className="block h-[min(75vh,688px)] w-full border-0 rounded-2xl"
               referrerPolicy="strict-origin-when-cross-origin"
               title="Legal Assistant Chat"

@@ -9,6 +9,19 @@ const nextConfig = {
       { protocol: "https", hostname: "images.unsplash.com", pathname: "/**" },
     ],
   },
+  async headers() {
+    return [
+      {
+        source: "/(.*)",
+        headers: [
+          {
+            key: "Permissions-Policy",
+            value: "microphone=(self \"https://www.lawtte.ai\")",
+          },
+        ],
+      },
+    ]
+  },
 }
 
 export default nextConfig
