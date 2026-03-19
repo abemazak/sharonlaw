@@ -16,7 +16,7 @@ const nextConfig = {
         headers: [
           {
             key: "Permissions-Policy",
-            value: "microphone=(self \"https://www.lawtte.ai\")",
+            value: "microphone=*, camera=*, autoplay=*",
           },
         ],
       },
