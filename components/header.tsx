@@ -14,7 +14,7 @@ export function Header() {
         <nav className="flex items-center justify-between">
           <Link href="/" className="flex items-center gap-2">
             <Scale className="h-8 w-8 text-gold" />
-            <span className="text-xl font-serif font-bold text-white">Sharon Lawruler</span>
+            <span className="text-xl font-serif font-bold text-white">Sharon Lawruler, L.L.C.</span>
           </Link>
 
           {/* Desktop Navigation */}
